@@ -1,0 +1,21 @@
+Nodo: bohr
+Número de elementos: 50000000
+Número de elementos (value): 50000000
+Time taken by reduction operation: 0.8971068859100342 seconds
+900 ms ± 627 μs per loop (mean ± std. dev. of 2 runs, 1 loop each)
+
+ 	 Computing the sum of numbers in the range [0, value): 1249999975000000
+
+Bucle for: 1.7554609775543213 s -> 1249999975000000
+sum(): 0.13684391975402832 s -> 1249999975000000
+683 ms ± 1.03 ms per loop (mean ± std. dev. of 3 runs, 5 loops each)
+137 ms ± 253 μs per loop (mean ± std. dev. of 3 runs, 5 loops each)
+Bucle for (array): 2.485022783279419 s -> 1249999975000000
+np.sum(): 0.016824722290039062 s -> 1249999975000000
+1.55 s ± 995 μs per loop (mean ± std. dev. of 3 runs, 5 loops each)
+16.9 ms ± 369 μs per loop (mean ± std. dev. of 3 runs, 5 loops each)
+Bucle for (njit): 0.026549339294433594 s -> 1249999975000000
+np.sum() (njit): 0.015581846237182617 s -> 1249999975000000
+22.6 ms ± 428 μs per loop (mean ± std. dev. of 3 runs, 5 loops each)
+15.1 ms ± 23.5 μs per loop (mean ± std. dev. of 3 runs, 5 loops each)
+Tiempo total de ejecución en la cola: 48 s
